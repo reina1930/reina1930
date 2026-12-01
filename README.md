@@ -14,7 +14,6 @@ Venho construindo minha base prática em desenvolvimento web, lógica de program
   <img align="left" alt="HTML5" title="HTML5" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
   <img align="left" alt="CSS3" title="CSS3" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
   <img align="left" alt="JavaScript" title="JavaScript" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img align="left" alt="Git" title="Git" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
   <img align="left" alt="VS Code" title="VS Code" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
 </p>
 
@@ -26,6 +25,7 @@ Venho construindo minha base prática em desenvolvimento web, lógica de program
 
 ---
 
+
 ### 🎯 Destaques Acadêmicos
 
 * **Vestibulares (Treineiro — 1º ano do EM):** Aprovado para a 2ª fase da **Fuvest (Exatas)** gabaritando Inglês; **38/45 acertos em Linguagens no Enem** (100% em Inglês).
@@ -33,17 +33,13 @@ Venho construindo minha base prática em desenvolvimento web, lógica de program
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 📚 Conhecimentos e Fundamentos Técnicos
 
-<p align="left">
-  <img 
-    height="180" 
-    alt="GitHub Stats de Raul Reina" 
-    src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-  <img 
-    height="180" 
-    alt="Linguagens mais usadas" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&custom_title=Linguagens&langs_count=5" 
-  />
-</p>
+* **HTML5:** estrutura semântica, formulários, listas, tabelas, metadados e acessibilidade.
+* **CSS3 e Layout:** seletores, especificidade, **Box Model**, **Flexbox** e noções de responsividade.
+* **JavaScript e Lógica de Programação:** variáveis, operadores, condicionais, laços de repetição, vetores, funções, **fluxogramas**, **pseudocódigo / teste de mesa** e manipulação do **DOM**.
+* **Banco de Dados e SQL:** modelagem relacional, **Chave Primária (PK)**, **Chave Estrangeira (FK)**, relacionamentos e consultas **SQL** (**CRUD:**).
+* **Arte Digital para Web:** sistemas de cores (**RGB e CMYK**), formatos de imagem (**Vetor/SVG e Bitmap/Raster**), tipografia e noções de **UI/UX**.
+* **Redes de Computadores e Web:** classificação de redes (**LAN, MAN e WAN**), arquitetura cliente-servidor, **IP**, **DNS**, **URL**, **HTTP e HTTPS**.
+* **Segurança da Informação:** ameaças digitais (**malware e phishing**), proteção com **antivírus** e **firewall**, boas práticas e noções de **LGPD**.
+* **Hardware:** montagem e manutenção de computadores.
