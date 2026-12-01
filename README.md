@@ -38,7 +38,7 @@ Venho construindo minha base prática em desenvolvimento web, lógica de program
 * **HTML5:** estrutura semântica, formulários, listas, tabelas, metadados e acessibilidade.
 * **CSS3 e Layout:** seletores, especificidade, **Box Model**, **Flexbox** e noções de responsividade.
 * **JavaScript e Lógica de Programação:** variáveis, operadores, condicionais, laços de repetição, vetores, funções, **fluxogramas**, **pseudocódigo / teste de mesa** e manipulação do **DOM**.
-* **Banco de Dados e SQL:** modelagem relacional, **Chave Primária (PK)**, **Chave Estrangeira (FK)**, relacionamentos e consultas **SQL** (**CRUD:**).
+* **Banco de Dados e SQL:** modelagem relacional, **Chave Primária (PK)**, **Chave Estrangeira (FK)**, relacionamentos e consultas **SQL** (**CRUD**).
 * **Arte Digital para Web:** sistemas de cores (**RGB e CMYK**), formatos de imagem (**Vetor/SVG e Bitmap/Raster**), tipografia e noções de **UI/UX**.
 * **Redes de Computadores e Web:** classificação de redes (**LAN, MAN e WAN**), arquitetura cliente-servidor, **IP**, **DNS**, **URL**, **HTTP e HTTPS**.
 * **Segurança da Informação:** ameaças digitais (**malware e phishing**), proteção com **antivírus** e **firewall**, boas práticas e noções de **LGPD**.
