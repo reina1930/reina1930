@@ -2,7 +2,7 @@
 
 **`Estudante de Desenvolvimento Web | Foco em Tecnologia e Engenharia`**
 
-Meu nome é **Raul Reina Lima**, tenho 16 anos, e moro em Taboão da Serra (SP). Estou concluindo o 1º ano do Ensino Médio, com foco de longo prazo em cursar **Engenharia de Computação na Escola Politécnica da USP**. 
+Meu nome é **Raul Reina**, tenho 16 anos, e sou de São Paulo (Brasil). Estou concluindo o 1º ano do Ensino Médio, com foco de longo prazo em cursar **Engenharia de Computação na Escola Politécnica da USP**. 
 
 Venho construindo minha base prática em desenvolvimento web, lógica de programação e bancos de dados, unindo disciplina acadêmica com projetos práticos.
 
@@ -41,4 +41,4 @@ Venho construindo minha base prática em desenvolvimento web, lógica de program
 * **Arte Digital para Web:** sistemas de cores (**RGB e CMYK**), formatos de imagem (**Vetor/SVG e Bitmap/Raster**), tipografia e noções de **UI/UX**.
 * **Redes de Computadores e Web:** classificação de redes (**LAN, MAN e WAN**), arquitetura cliente-servidor, **IP**, **DNS**, **URL**, **HTTP e HTTPS**.
 * **Segurança da Informação:** ameaças digitais (**malware e phishing**), proteção com **antivírus** e **firewall**, boas práticas e noções de **LGPD**.
-* **Hardware:** montagem e manutenção de computadores.
+* **Hardware:** familiaridade com arquitetura de hardware, com experiência prática na montagem e configuração de PCs.
