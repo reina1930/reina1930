@@ -8,20 +8,22 @@ Venho construindo minha base prática em desenvolvimento web, lógica de program
 
 ---
 
-
 ### 💻 Tecnologias e Fundamentos em Estudo
 
 <p align="left">
   <img alt="HTML5" title="HTML5" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;&nbsp;
   <img alt="CSS3" title="CSS3" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />&nbsp;&nbsp;
   <img alt="JavaScript" title="JavaScript" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />&nbsp;&nbsp;
+  <img alt="Node.js" title="Node.js" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />&nbsp;&nbsp;
   <img alt="SQL" title="SQL" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />&nbsp;&nbsp;
+  <img alt="Git" title="Git" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />&nbsp;&nbsp;
   <img alt="VS Code" title="VS Code" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
 </p>
 
-* **Front-end:** HTML5 semântico, CSS3 (Box Model e Flexbox) e JavaScript (lógica de programação e manipulação do DOM)
-* **Dados:** Fundamentos de Banco de Dados relacional (modelagem PK/FK e SQL/CRUD)
+* **Desenvolvimento Web:** HTML5 semântico, CSS3 (Box Model e Flexbox) e JavaScript (lógica de programação, manipulação do DOM e noções de Node.js)
+* **Dados e Versionamento:** Fundamentos de Banco de Dados relacional (modelagem PK/FK e SQL/CRUD), Git e GitHub
 * **Base Técnica:** Funcionamento da Web (cliente-servidor, redes, HTTP/HTTPS), Arte Digital para Web e montagem/manutenção de hardware
+  
 ---
 
 
