@@ -9,7 +9,6 @@ Venho construindo minha base prática em desenvolvimento web, lógica de program
 ---
 
 ### 💻 Tecnologias e Fundamentos em Estudo
-
 <p align="left">
   <img alt="HTML5" title="HTML5" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;&nbsp;
   <img alt="CSS3" title="CSS3" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />&nbsp;&nbsp;
