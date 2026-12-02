@@ -2,7 +2,7 @@
 
 **`Estudante de Desenvolvimento Web | Foco em Tecnologia e Engenharia`**
 
-Olá! Meu nome é **Raul Reina Lima**, tenho 16 anos, e moro em Taboão da Serra (SP). Estou concluindo o 1º ano do Ensino Médio, com foco de longo prazo em cursar **Engenharia de Computação na Escola Politécnica da USP**. 
+Meu nome é **Raul Reina Lima**, tenho 16 anos, e moro em Taboão da Serra (SP). Estou concluindo o 1º ano do Ensino Médio, com foco de longo prazo em cursar **Engenharia de Computação na Escola Politécnica da USP**. 
 
 Venho construindo minha base prática em desenvolvimento web, lógica de programação e bancos de dados, unindo disciplina acadêmica com projetos práticos.
 
