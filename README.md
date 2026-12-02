@@ -8,7 +8,9 @@ Venho construindo minha base prática em desenvolvimento web, lógica de program
 
 ---
 
+
 ### 💻 Tecnologias e Fundamentos em Estudo
+
 <p align="left">
   <img alt="HTML5" title="HTML5" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;&nbsp;
   <img alt="CSS3" title="CSS3" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />&nbsp;&nbsp;
@@ -17,12 +19,9 @@ Venho construindo minha base prática em desenvolvimento web, lógica de program
   <img alt="VS Code" title="VS Code" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
 </p>
 
-<br/><br/>
-
 * **Front-end:** HTML5 semântico, CSS3 (Box Model e Flexbox) e JavaScript (lógica de programação e manipulação do DOM)
-* **Dados e Versionamento:** Fundamentos de Banco de Dados relacional (modelagem PK/FK, SQL/CRUD) e Git/GitHub
+* **Dados:** Fundamentos de Banco de Dados relacional (modelagem PK/FK e SQL/CRUD)
 * **Base Técnica:** Funcionamento da Web (cliente-servidor, redes, HTTP/HTTPS), Arte Digital para Web e montagem/manutenção de hardware
-
 ---
 
 
